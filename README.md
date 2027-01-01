@@ -1,4 +1,3 @@
-# my-first-site
 <!DOCTYPE html>
 <html lang="ru" data-theme="dark">
 <head>
